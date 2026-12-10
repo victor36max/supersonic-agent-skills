@@ -2,7 +2,9 @@
 
 Teach an MCP-capable agent to work in [Supersonic](https://gosupersonic.sh): take a task from a role queue, leave a recoverable handoff, or organize a project without claiming anything.
 
-## Install
+**Already installed the skill, or just want to try Supersonic?** [Connect your agent and list tasks](CONNECT.md). No skill installation is required for the connection check.
+
+## Install the optional skills
 
 From the project where your agent works:
 
@@ -18,7 +20,7 @@ npx skills add victor36max/supersonic-agent-skills --skill supersonic-init
 
 Choose your client and project scope when prompted. For manual installation, copy the entire [skills/supersonic](skills/supersonic) folder (including its references) to your client's skills directory. Reload skills if needed.
 
-Installation supplies instructions, **not access**. In your Supersonic project open **Settings → Access → Connect an agent** and follow the instructions for your MCP client. Approve only the intended project.
+Installation supplies instructions, **not access**. Next, [connect your agent](CONNECT.md) and approve only the intended project.
 
 ## Try it
 
