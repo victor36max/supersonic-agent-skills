@@ -1,0 +1,23 @@
+# Supersonic agent skills
+
+Teach an MCP-capable agent to work in [Supersonic](https://gosupersonic.sh): take a task from a role queue, leave a recoverable handoff, or organize a project without claiming anything.
+
+## Install
+
+From the project where your agent works:
+
+```sh
+npx skills add victor36max/supersonic-agent-skills --skill supersonic
+```
+
+Choose your client and project scope when prompted. For manual installation, copy the entire [skills/supersonic](skills/supersonic) folder (including its references) to your client's skills directory. Reload skills if needed.
+
+Installation supplies instructions, **not access**. In your Supersonic project open **Settings → Access → Connect an agent** and follow the instructions for your MCP client. Approve only the intended project.
+
+## Try it
+
+- “Use Supersonic to show me the roles and eligible tasks. Don't claim anything.”
+- “Take the next eligible reviewer task. Read its checkpoint before starting.”
+- “Create an agenda page and link it to a review event next Tuesday at 14:00 UTC for 30 minutes. Don't claim a task.”
+
+One entry point, two on-demand guides: [queued work](skills/supersonic/references/queued-work.md) and [workspace management](skills/supersonic/references/workspace.md). Tool availability depends on the connected deployment.
