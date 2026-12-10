@@ -10,6 +10,12 @@ From the project where your agent works:
 npx skills add victor36max/supersonic-agent-skills --skill supersonic
 ```
 
+For the optional, explicitly invoked project setup interview, also install:
+
+```sh
+npx skills add victor36max/supersonic-agent-skills --skill supersonic-init
+```
+
 Choose your client and project scope when prompted. For manual installation, copy the entire [skills/supersonic](skills/supersonic) folder (including its references) to your client's skills directory. Reload skills if needed.
 
 Installation supplies instructions, **not access**. In your Supersonic project open **Settings → Access → Connect an agent** and follow the instructions for your MCP client. Approve only the intended project.
@@ -20,4 +26,6 @@ Installation supplies instructions, **not access**. In your Supersonic project o
 - “Take the next eligible reviewer task. Read its checkpoint before starting.”
 - “Create an agenda page and link it to a review event next Tuesday at 14:00 UTC for 30 minutes. Don't claim a task.”
 
-One entry point, two on-demand guides: [queued work](skills/supersonic/references/queued-work.md) and [workspace management](skills/supersonic/references/workspace.md). Tool availability depends on the connected deployment.
+For a new project, invoke [supersonic-init](skills/supersonic-init/SKILL.md) and describe the first outcome you want. It proposes a project, roles and workflow, applies the approved setup where authorized, and verifies it. If your deployment only supports project-scoped access, it will ask you to complete the unavailable setup steps in Supersonic.
+
+For everyday work, the root skill has two on-demand guides: [queued work](skills/supersonic/references/queued-work.md) and [workspace management](skills/supersonic/references/workspace.md). Tool availability depends on the connected deployment.
