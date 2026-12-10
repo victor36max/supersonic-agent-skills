@@ -26,6 +26,6 @@ Installation supplies instructions, **not access**. In your Supersonic project o
 - “Take the next eligible reviewer task. Read its checkpoint before starting.”
 - “Create an agenda page and link it to a review event next Tuesday at 14:00 UTC for 30 minutes. Don't claim a task.”
 
-For a new project, invoke [supersonic-init](skills/supersonic-init/SKILL.md) and describe the first outcome you want. It proposes a project, roles and workflow, applies the approved setup where authorized, and verifies it. If your deployment only supports project-scoped access, it will ask you to complete the unavailable setup steps in Supersonic.
+For a new project, invoke [supersonic-init](skills/supersonic-init/SKILL.md) and describe the first outcome you want. It proposes a project, roles and workflow, applies the approved setup where authorized, and verifies it. For a new project, authorize the agent to create one during connection. It stays scoped to that project afterward. Older deployments may not offer this choice.
 
 For everyday work, the root skill has two on-demand guides: [queued work](skills/supersonic/references/queued-work.md) and [workspace management](skills/supersonic/references/workspace.md). Tool availability depends on the connected deployment.

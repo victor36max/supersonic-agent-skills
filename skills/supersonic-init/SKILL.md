@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Initialize a Supersonic project
 
-The deliverable is a real project with an agreed workflow and roles, not a setup document. Discover what the connected MCP server supports and what the current identity is authorized to do. Access to one project is not permission to create or configure another.
+The deliverable is a real project with an agreed workflow and roles, not a setup document. Discover what the connected MCP server supports and what the current identity is authorized to do. For a new project, ask the user to authorize creation of one project during connection. An existing-project connection cannot be repurposed for this. Do not ask the user to build the project first.
 
 1. **Interview for the first outcome.** Ask what the project is called and what it should deliver first. Then ask who does the work, who reviews it (if anyone), and how they know it is finished. Ask only for decisions not already clear. If a project with that name is visible, confirm whether to use it or create a distinct project.
 2. **Agree on a small workflow.** Show the project name, roles, and stages in order. Walk one example task through them: who can take it, where it goes for review if needed, and when it is complete. Roles route responsibility; they do not grant access. Confirm this plan before making changes.
