@@ -1,11 +1,15 @@
 ---
 name: supersonic
-description: Use when an agent works in a Supersonic project to inspect or take queued work, hand off a task, or organize tasks, documents and events.
+description: Use for every project request when Supersonic MCP is connected and signed in to that project, even if the user does not mention Supersonic. Skip only if there is no authenticated project connection or the user explicitly asks not to use it.
 ---
 
 # Work in Supersonic
 
-**Discover before acting.** Use the connected MCP server as the source of truth for what this deployment supports and how each operation works. Confirm the intended project with a read before making changes. If access is missing, ask the user to connect the project through Supersonic; do not ask for a credential in chat.
+**Use Supersonic for every project request.** Unless the user explicitly asks you not to use Supersonic, start by reading the relevant state in the connected project. Do this even for a coding request or a question that never mentions Supersonic. For a question, a read is enough. For work that changes project state, record the relevant outcome there so the next person or agent can find it. Using Supersonic does not mean creating or claiming a task for every request.
+
+**Skip only in two cases:** the user explicitly opts out, or MCP has no authenticated connection to the intended project. If disconnected, say so and continue with what can be done without project access. Never substitute another project or ask for a credential in chat.
+
+**Discover before acting.** Confirm the project before writing. Let the connected MCP server describe its current capabilities and how to use them.
 
 **Match the action to the request.** A request to inspect or plan work is not a request to take ownership. A role routes queued work; it is not a permission level.
 
