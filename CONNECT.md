@@ -4,7 +4,7 @@ Start here if you want your agent to read a project. Already installed the Super
 
 ## Choose your client
 
-Open your project in [Supersonic](https://gosupersonic.sh) (or your team’s Supersonic workspace). On the board choose **Connect an agent** or **Agent setup**. You can also find it in **Settings → Access → Connect an agent**. Select your client to get the exact command or configuration for that workspace.
+Open your project in [Supersonic](https://gosupersonic.sh) (or your team’s Supersonic workspace). On the board choose **Connect an agent** or **Agent setup**. You can also find it in **Settings → Access → Connect an agent**. Choose **Standard MCP (OAuth)**. Add the displayed `/mcp` URL as a remote HTTP server in your client and choose OAuth sign-in. Use the displayed public client settings if prompted; no client secret or login script is needed. For client-specific commands, select your client instead:
 
 | Where you run your agent | What to do with the setup instructions |
 | --- | --- |
@@ -12,8 +12,15 @@ Open your project in [Supersonic](https://gosupersonic.sh) (or your team’s Sup
 | Codex | Run the add command, then the login command. If the callback is rejected, ask your workspace administrator to check the exact callback URL printed by Codex, including its path. |
 | Gemini CLI | Merge the server entry into your settings without replacing other servers. Restart Gemini CLI and run `/mcp auth supersonic`. |
 | Pi | Run the add and login commands in the trusted directory where you use Pi. |
-| Another MCP client | Choose **Other MCP client**. Use the displayed remote server URL and OAuth settings; no client secret is required. |
-| A cloud terminal without a browser | Choose **Cloud agent (no browser)**. Run the helper in your terminal, open the device approval page on your own device, and enter only the code from that terminal. Finish setup in the new shell. |
+
+## Connecting over SSH
+
+Start OAuth sign-in in your remote client and open its authorization URL in your laptop browser. After approval, the redirect must reach the client that started sign-in:
+
+- **If your client offers callback paste**, copy the full redirected URL from the browser address bar into the waiting sign-in prompt, even if the browser says it cannot reach localhost. Never paste it into agent chat.
+- **If your client waits for a loopback callback**, forward the callback port before starting login. For a registered callback at `http://127.0.0.1:8765/callback`, connect from your laptop with `ssh -L 127.0.0.1:8765:127.0.0.1:8765 user@host`. Use the address and port for your client’s actual listener and keep SSH open until login finishes.
+
+Use device-code sign-in only if your client supports the OAuth device grant (RFC 8628) **for remote MCP servers**, not just for its own account. In that case, open the verification URL on your own device and enter the short code shown by your client. No callback is needed.
 
 ## Approve one project
 
