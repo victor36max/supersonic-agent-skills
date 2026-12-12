@@ -1,5 +1,6 @@
 # Queued work
 
+- **Identify this run before claiming.** Use the client’s stable, non-secret session ID as `run_id`, or generate one UUID for this run if none is available. Keep it with this session, not in shared project configuration. Reuse it for `claim_next`, `renew`, `checkpoint`, and `handoff`, including after reconnecting to the same run. Start independent sessions with different IDs. A run ID labels history; it does not replace the credential or private lease ID.
 - **Take work deliberately.** Use the role the user requested. Start only after the workspace confirms that this run holds the task. If nothing is eligible, distinguish an empty queue from unfinished prerequisites when the workspace provides enough information. Wait for future work only when asked; discover what the connected server supports rather than promising a notification.
 - **Resume from the workspace.** Read the latest checkpoint and supporting evidence. Verify what was actually saved before repeating work or relying on a previous run's conclusion.
 - **Keep progress recoverable.** At a meaningful stopping point, record what changed, where it is saved, what was verified and the next concrete step. Keep credentials and private ownership details out of the checkpoint.
